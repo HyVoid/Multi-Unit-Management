@@ -381,9 +381,9 @@ If your multi-facility management accounting workflow connects to cross-entity e
 
 * [**rolling-cashflow-forecast**](https://github.com/HyVoid/rolling-cashflow-forecast) — Forecasts short- and medium-term cash liquidity under changing facility operating, staffing, and financing assumptions.
 
-* [**3-statement-financial-model-excel**](https://github.com/HyVoid/3-statement-financial-model-excel) — Links income statement, balance sheet, and cash flow forecasts with working capital and debt schedules for portfolio-level planning.
+* [**3-statement-financial-forecast**](https://github.com/HyVoid/3-statement-financial-forecast) — Links income statement, balance sheet, and cash flow forecasts with working capital and debt schedules for portfolio-level planning.
 
-* [**workforce-planning-payroll-excel-dashboard**](https://github.com/HyVoid/workforce-planning-payroll-excel-dashboard) — Consolidates payroll spending, contracted hours, overtime ratios, and staffing utilization across departments and facilities.
+* [**workforce-payroll-planning-**](https://github.com/HyVoid/workforce-payroll-planning-) — Consolidates payroll spending, contracted hours, overtime ratios, and staffing utilization across departments and facilities.
 
 ## License
 
