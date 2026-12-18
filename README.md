@@ -1,4 +1,6 @@
 # Assisted Living Cost Allocation & Management Accounting Excel Template for Multi-Facility Operators
+<img width="1920" height="897" alt="image" src="https://github.com/user-attachments/assets/16007e97-6fcf-49c7-a8ce-c1f034eb8058" />
+
 
 A lightweight **Multi-Unit Financial Reporting & Cost Allocation Engine (`.xlsx`)** built for multi-facility assisted living operators, CEOs, CFOs, financial controllers, management accountants, and regional directors. Designed around one discipline—**One Source Transaction $\rightarrow$ Controlled Allocation $\rightarrow$ Unit Profitability $\rightarrow$ Reconciled Consolidated Reporting**—it turns single-entry general-ledger transactions into **unit-level profit and loss (P&L) statements**, **direct contribution margins vs. shared-cost burdens**, **editable allocation rules validated to $100\%$**, and a **three-way consolidated reconciliation targeting $\$0$ variance** across six structured worksheets offline.
 
