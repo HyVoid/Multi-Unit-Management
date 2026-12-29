@@ -6,9 +6,9 @@ A lightweight **Multi-Unit Financial Reporting & Cost Allocation Engine (`.xlsx`
 
 Available in two Excel workbook editions (**Free Core** for 3-unit portfolios on a 2026 calendar, and **Full Version** scaled up to 30 active facilities on a 2027 calendar with a redesigned `P1`–`P6` executive action dashboard), this product gives leadership **multiple management views from one source transaction**—reliably answering three executive questions every month without double-counting a single dollar: ***"How is each facility actually performing?"***, ***"How is the company performing overall?"***, and ***"Which buildings require immediate management action first?"***
 
-**Try the workflow:** [Open the Interactive Browser Trial Experience](https://hyvoid.github.io/Multi-Unit-Management/) — Explore a representative multi-facility cost allocation and unit-profitability workflow in your browser to see how single-entry shared expenses, editable allocation percentages, and facility margins interact. This browser trial demonstrates the problem-solving process; it does not include the full six-worksheet Excel architecture, structured `tbl_*` audit tables, three-way general-ledger reconciliation, or permanent month-end close archiving.
+**Try the workflow:** [Open the Interactive Browser Trial Experience](https://hyvoid.github.io/Multi-Unit-Management/). Explore a representative multi-facility cost allocation and unit-profitability workflow in your browser to see how single-entry shared expenses, editable allocation percentages, and facility margins interact. This browser trial demonstrates the problem-solving process; it does not include the full six-worksheet Excel architecture, structured `tbl_*` audit tables, three-way general-ledger reconciliation, or permanent month-end close archiving.
 
-**Use the Excel workbench:** [Compare Free Core & Full Version on Theseus Workshop](https://theseusworkshop.com/l/jphpc?utm_source=github&utm_medium=GitHub%20README) — Choose the Excel workbook edition that fits your facility count and reporting depth, and run recurring monthly and annual closes locally while keeping resident revenue, staffing costs, facility margins, and corporate overhead schedules completely offline.
+**Use the Excel workbench:** [Compare Free Core & Full Version on Theseus Workshop](https://theseusworkshop.com/l/jphpc?utm_source=github&utm_medium=GitHub%20README). Choose the Excel workbook edition that fits your facility count and reporting depth, and run recurring monthly and annual closes locally while keeping resident revenue, staffing costs, facility margins, and corporate overhead schedules completely offline.
 
 ## Browser Demo vs. Free Core vs. Full Version at a Glance
 
@@ -380,12 +380,13 @@ This product is maintained and improved through practical use and user feedback.
 
 ## About Theseus Workshop
 
-**Practical industry frameworks, simplified into everyday Excel tools.**
+**Practical Tools for Clearer Business Decisions.**
 
-Theseus Workshop turns established business and operational logic into practical, lightweight decision tools. Our focus is to make useful analysis accessible through familiar spreadsheets, with clear workflows and without unnecessary software complexity.
+Theseus Workshop turns recurring operational and industry logic into editable, unlocked Excel workbooks and operational guides. We build focused spreadsheet systems for teams and independent operators who need traceable calculations in familiar tools.
 
-- **Get this tool (Free Core & Full Version):** [Assisted Living Cost Allocation Excel Workbook](https://theseusworkshop.com/l/jphpc?utm_source=github&utm_medium=GitHub%20README)
-- **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
+- **Get this workbook (Free Core & Full Version):** [View Assisted Living Facility Cost Allocation Model in the Workshop](https://theseusworkshop.com/l/jphpc?utm_source=github&utm_medium=GitHub%20README)
+- **Explore all nine domains on GitHub:** [Business Decision Toolbox](https://github.com/HyVoid/business-decision-toolbox)
+- **Publisher standards and background:** [About Theseus Workshop](https://github.com/HyVoid/HyVoid)
 
 ### Companion Tools
 
@@ -402,14 +403,19 @@ The files in this repository are licensed under the **Apache License 2.0**.
 
 See the [`LICENSE`](LICENSE) file for the complete license text. You are free to use, modify, reproduce, and distribute repository materials covered by this license in accordance with its terms. If packaged Excel deliverables downloaded via external store listings specify additional or separate terms, refer to the license documentation included with that package.
 
-## Stay Connected with Theseus Workshop
+## Keep Thinking with Theseus Workshop
 
-This workbook is part of a wider collection of practical tools for recurring business decisions. **Theseus Workshop** turns established business and industry logic into straightforward Excel tools that everyday operators can use—without unnecessary software complexity.
+Every repository in Theseus Workshop documents the logic behind a recurring operational decision. Pick up where it helps most:
 
-If you would like to hear about new tools, practical workflow ideas, and updates from our work, you are welcome to follow along *(completely optional)*:
+1. **Put this method to work:** [View Assisted Living Facility Cost Allocation Model in the Workshop](https://theseusworkshop.com/l/jphpc?utm_source=github&utm_medium=GitHub%20README) to compare Free Core and Full Version editions, inspect workbook previews, and download the editable Excel workbook.
+2. **Read the logic behind the numbers:** [Explore the Journal](https://blog.theseusworkshop.com/) for operational guides on calculation rules, assumptions, and decision trade-offs.
+3. **Look through other operational domains:** [Browse the Workshop](https://theseusworkshop.com/) to inspect editable workbooks and free starter sheets across nine domains. Buying is optional.
+4. **Follow for the long term:** [Subscribe by email](https://theseusworkshop.com/subscribe) or follow the [RSS feed](https://blog.theseusworkshop.com/feed.xml) for quiet notes on new operational guides, free starter sheets, and domain workbooks.
 
-1. **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
-2. **Read the Journal:** [learn the magic here](https://blog.theseusworkshop.com/)
-3. **subscribe to our latest updates:** [let's see what's cool next](https://theseusworkshop.com/subscribe)
+---
 
-Thank you again for being part of **Theseus Workshop**. We hope this workbook makes your facility cost allocation and month-end closes clearer, smoother, and more rewarding.
+**Theseus Workshop**  
+*Stay Curious. Choose Thoughtfully. Deliver Reliably.*
+
+Build the judgment everyday work rarely teaches.  
+**Keep thinking with Theseus Workshop.**
